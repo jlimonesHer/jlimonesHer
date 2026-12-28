@@ -1,5 +1,5 @@
 <h1 align="center">¡Hey! 👋 Soy José Carlos Limones</h1>
-<p align="center">QA Engineer ⚙️ | Full Stack Dev 💻 | Automatizador de todo lo automatizable 🤖 | Málaga 🇪🇸</p>
+<p align="center">QA Engineer ⚙️ | Full Stack Dev 💻 | Automatizador de todo lo automatizable 🤖 | Sevilla 🇪🇸</p>
 
 ---
 
